@@ -1,4 +1,19 @@
 /**
+ *
+ *	@Project: @cldmv/io-kasa-api
+ *	@Filename: src/lib/link.mts
+ *	@Date: 2026-05-19T19:49:21-07:00 (1779245361)
+ *	@Author: Nate Corcoran <CLDMV>
+ *	@Email: <Shinrai@users.noreply.github.com>
+ *	-----
+ *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
+ *	@Last modified time: 2026-11-28T09:57:23-08:00 (1795888643)
+ *	-----
+ *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
+ *
+ */
+
+/**
  * Device-linking helper — gang N devices so a transition on any one of them
  * propagates to the rest. One line replaces the watch + bulk + echo-suppression
  * boilerplate that the [examples/linked-group](../../examples/linked-group.mjs)

@@ -1,4 +1,19 @@
 /**
+ *
+ *	@Project: @cldmv/io-kasa-api
+ *	@Filename: src/lib/types.mts
+ *	@Date: 2026-05-17T18:36:57-07:00 (1779068217)
+ *	@Author: Nate Corcoran <CLDMV>
+ *	@Email: <Shinrai@users.noreply.github.com>
+ *	-----
+ *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
+ *	@Last modified time: 2026-11-28T09:57:23-08:00 (1795888643)
+ *	-----
+ *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
+ *
+ */
+
+/**
  * Shared types for the Kasa API modules.
  *
  * These types are used both by the API modules (for typing `self` from

@@ -1,5 +1,20 @@
 #!/usr/bin/env node
 /**
+ *
+ *	@Project: @cldmv/io-kasa-api
+ *	@Filename: tools/motionwatch.mts
+ *	@Date: 2026-05-18T15:13:30-07:00 (1779142410)
+ *	@Author: Nate Corcoran <CLDMV>
+ *	@Email: <Shinrai@users.noreply.github.com>
+ *	-----
+ *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
+ *	@Last modified time: 2026-11-28T09:57:27-08:00 (1795888647)
+ *	-----
+ *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
+ *
+ */
+
+/**
  * Live demo of the debounced PIR motion watcher.
  *
  * Locates a motion switch by alias and runs `api.monitor.watchMotion` — the

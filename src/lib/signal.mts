@@ -1,4 +1,19 @@
 /**
+ *
+ *	@Project: @cldmv/io-kasa-api
+ *	@Filename: src/lib/signal.mts
+ *	@Date: 2026-05-18T11:03:38-07:00 (1779127418)
+ *	@Author: Nate Corcoran <CLDMV>
+ *	@Email: <Shinrai@users.noreply.github.com>
+ *	-----
+ *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
+ *	@Last modified time: 2026-11-28T09:57:23-08:00 (1795888643)
+ *	-----
+ *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
+ *
+ */
+
+/**
  * Network-health reporting — RSSI of devices, sorted best→worst.
  *
  * Built on the dynamic bulk layer: it resolves a device list (a CIDR sweep, an

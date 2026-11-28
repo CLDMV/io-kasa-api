@@ -1,4 +1,19 @@
 /**
+ *
+ *	@Project: @cldmv/io-kasa-api
+ *	@Filename: src/api/switch/switch.mts
+ *	@Date: 2026-05-18T08:58:07-07:00 (1779119887)
+ *	@Author: Nate Corcoran <CLDMV>
+ *	@Email: <Shinrai@users.noreply.github.com>
+ *	-----
+ *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
+ *	@Last modified time: 2026-11-28T09:57:22-08:00 (1795888642)
+ *	-----
+ *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
+ *
+ */
+
+/**
  * Wall light-switch control (HS200, HS210, HS220, HS230, KS200M, KS220M, ES20M):
  *   switch.power.{get,set} · switch.on() · switch.off() · switch.toggle()
  *

@@ -1,14 +1,16 @@
 /**
- *	@Project: @cldmv/kasa-api
- *	@Filename: /tools/motiontest.mts
- *	@Date: 2026-05-18 13:35:21 -07:00 (1779136521)
+ *
+ *	@Project: @cldmv/io-kasa-api
+ *	@Filename: tools/motiontest.mts
+ *	@Date: 2026-05-18T13:35:21-07:00 (1779136521)
  *	@Author: Nate Corcoran <CLDMV>
  *	@Email: <Shinrai@users.noreply.github.com>
  *	-----
  *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
- *	@Last modified time: 2026-05-18 14:06:55 -07:00 (1779138415)
+ *	@Last modified time: 2026-11-28T09:57:27-08:00 (1795888647)
  *	-----
  *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
+ *
  */
 
 /**

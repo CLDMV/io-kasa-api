@@ -1,4 +1,19 @@
 /**
+ *
+ *	@Project: @cldmv/io-kasa-api
+ *	@Filename: src/api/bulb/bulb.mts
+ *	@Date: 2026-05-17T18:36:57-07:00 (1779068217)
+ *	@Author: Nate Corcoran <CLDMV>
+ *	@Email: <Shinrai@users.noreply.github.com>
+ *	-----
+ *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
+ *	@Last modified time: 2026-11-28T09:57:19-08:00 (1795888639)
+ *	-----
+ *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
+ *
+ */
+
+/**
  * Smart-bulb control (LB-series, KL-series), addressed as resources:
  *   bulb.state.{get,set} · bulb.power.{get,set} · bulb.on() · bulb.off()
  *   bulb.brightness.{get,set} · bulb.color.{get,set} · bulb.colorTemp.{get,set}

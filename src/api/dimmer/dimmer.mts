@@ -1,4 +1,19 @@
 /**
+ *
+ *	@Project: @cldmv/io-kasa-api
+ *	@Filename: src/api/dimmer/dimmer.mts
+ *	@Date: 2026-05-18T08:58:07-07:00 (1779119887)
+ *	@Author: Nate Corcoran <CLDMV>
+ *	@Email: <Shinrai@users.noreply.github.com>
+ *	-----
+ *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
+ *	@Last modified time: 2026-11-28T09:57:19-08:00 (1795888639)
+ *	-----
+ *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
+ *
+ */
+
+/**
  * Dimmer-switch control (HS220, KS220, KS230, ES20M), addressed as resources:
  *   dimmer.brightness.{get,set} · dimmer.parameters.get
  *   dimmer.fade.{on,off}.{get,set} · dimmer.gentle.{on,off}.{get,set}

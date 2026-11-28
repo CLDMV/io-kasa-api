@@ -1,4 +1,19 @@
 /**
+ *
+ *	@Project: @cldmv/io-kasa-api
+ *	@Filename: src/lib/aliases.mts
+ *	@Date: 2026-05-19T20:12:41-07:00 (1779246761)
+ *	@Author: Nate Corcoran <CLDMV>
+ *	@Email: <Shinrai@users.noreply.github.com>
+ *	-----
+ *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
+ *	@Last modified time: 2026-11-28T09:57:22-08:00 (1795888642)
+ *	-----
+ *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
+ *
+ */
+
+/**
  * Alias-management helper — `api.aliases.apply` and `api.aliases.watch`.
  *
  * Takes a desired-state {@link AliasMap} (loaded from a JSON file, an object,

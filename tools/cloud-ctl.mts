@@ -1,5 +1,20 @@
 #!/usr/bin/env node
 /**
+ *
+ *	@Project: @cldmv/io-kasa-api
+ *	@Filename: tools/cloud-ctl.mts
+ *	@Date: 2026-05-18T20:03:56-07:00 (1779159836)
+ *	@Author: Nate Corcoran <CLDMV>
+ *	@Email: <Shinrai@users.noreply.github.com>
+ *	-----
+ *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
+ *	@Last modified time: 2026-11-28T09:57:26-08:00 (1795888646)
+ *	-----
+ *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
+ *
+ */
+
+/**
  * Kasa cloud-server control — EXPERIMENTAL, scoped to one device.
  *
  * The `cnCloud` namespace lets a device be pointed at a different cloud

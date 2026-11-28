@@ -1,4 +1,19 @@
 /**
+ *
+ *	@Project: @cldmv/io-kasa-api
+ *	@Filename: src/api/motion/motion.mts
+ *	@Date: 2026-05-18T08:58:07-07:00 (1779119887)
+ *	@Author: Nate Corcoran <CLDMV>
+ *	@Email: <Shinrai@users.noreply.github.com>
+ *	-----
+ *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
+ *	@Last modified time: 2026-11-28T09:57:21-08:00 (1795888641)
+ *	-----
+ *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
+ *
+ */
+
+/**
  * Motion (PIR) and ambient-light (LAS) sensors on motion switches
  * (KS200M, KS220M, ES20M), addressed as resources:
  *   motion.pir.{get,set} · motion.pir.sensitivity.{get,set}

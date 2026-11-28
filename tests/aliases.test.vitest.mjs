@@ -1,13 +1,13 @@
 /**
  *
  *	@Project: @cldmv/io-kasa-api
- *	@Filename: /tests/aliases.test.vitest.mjs
+ *	@Filename: tests/aliases.test.vitest.mjs
  *	@Date: 2026-05-19T20:12:41-07:00 (1779246761)
  *	@Author: Nate Corcoran <CLDMV>
  *	@Email: <Shinrai@users.noreply.github.com>
  *	-----
  *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
- *	@Last modified time: 2026-10-02T12:32:44-07:00 (1790969564)
+ *	@Last modified time: 2026-11-28T09:57:23-08:00 (1795888643)
  *	-----
  *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
  *

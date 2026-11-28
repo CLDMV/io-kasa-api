@@ -1,4 +1,19 @@
 /**
+ *
+ *	@Project: @cldmv/io-kasa-api
+ *	@Filename: src/api/schedule/schedule.mts
+ *	@Date: 2026-05-17T18:36:57-07:00 (1779068217)
+ *	@Author: Nate Corcoran <CLDMV>
+ *	@Email: <Shinrai@users.noreply.github.com>
+ *	-----
+ *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
+ *	@Last modified time: 2026-11-28T09:57:21-08:00 (1795888641)
+ *	-----
+ *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
+ *
+ */
+
+/**
  * On-device schedule (timer) rules: `schedule.rules.get` · `schedule.rules.clear()`.
  *
  * The schedule namespace stores rules that switch the relay/light at fixed

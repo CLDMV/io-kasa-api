@@ -1,13 +1,13 @@
 /**
  *
  *	@Project: @cldmv/io-kasa-api
- *	@Filename: /.configs/eslint.config.mjs
+ *	@Filename: .configs/eslint.config.mjs
  *	@Date: 2026-05-18T08:50:20-07:00 (1779119420)
  *	@Author: Nate Corcoran <CLDMV>
  *	@Email: <Shinrai@users.noreply.github.com>
  *	-----
  *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
- *	@Last modified time: 2026-10-02T12:32:38-07:00 (1790969558)
+ *	@Last modified time: 2026-11-28T09:57:03-08:00 (1795888623)
  *	-----
  *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
  *

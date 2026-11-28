@@ -1,3 +1,18 @@
+/**
+ *
+ *	@Project: @cldmv/io-kasa-api
+ *	@Filename: .configs/vitest.config.mts
+ *	@Date: 2026-05-18T08:50:20-07:00 (1779119420)
+ *	@Author: Nate Corcoran <CLDMV>
+ *	@Email: <Shinrai@users.noreply.github.com>
+ *	-----
+ *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
+ *	@Last modified time: 2026-11-28T09:57:03-08:00 (1795888623)
+ *	-----
+ *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
+ *
+ */
+
 import { existsSync } from "node:fs";
 import { resolve } from "node:path";
 import { defineConfig } from "vitest/config";
