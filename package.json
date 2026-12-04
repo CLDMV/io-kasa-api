@@ -90,7 +90,7 @@
 		"esbuild": "^0.28.0"
 	},
 	"devDependencies": {
-		"@cldmv/configs": "^1.5.0",
+		"@cldmv/configs": "^1.6.0",
 		"@cldmv/fix-headers": "^2.6.1",
 		"@cldmv/jsonv": "^1.2.4",
 		"@cldmv/prettier-plugin-jsonv": "^1.2.4",
