@@ -95,16 +95,16 @@
 		"@cldmv/jsonv": "^1.2.4",
 		"@cldmv/prettier-plugin-jsonv": "^1.2.4",
 		"@cldmv/slothlet-types": "^3.20.0",
-		"@cldmv/vitest-runner": "^1.11.4",
+		"@cldmv/vitest-runner": "^2.0.0",
 		"@eslint/js": "^10.0.1",
 		"@types/node": "^22.19.19",
-		"@vitest/coverage-v8": "^5.0.2",
+		"@vitest/coverage-v8": "^5.1.2",
 		"eslint": "^10.11.0",
 		"globals": "^17.12.0",
 		"prettier": "^3.9.9",
 		"typescript": "^6.0.3",
 		"typescript-eslint": "^8.70.1",
-		"vitest": "^5.0.2"
+		"vitest": "^5.1.2"
 	},
 	"files": [
 		"dist/",
