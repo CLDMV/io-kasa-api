@@ -95,7 +95,7 @@
 		"@cldmv/jsonv": "^1.2.4",
 		"@cldmv/prettier-plugin-jsonv": "^1.2.4",
 		"@cldmv/slothlet-types": "^3.20.0",
-		"@cldmv/vitest-runner": "^2.0.0",
+		"@cldmv/vitest-runner": "^2.1.0",
 		"@eslint/js": "^10.0.1",
 		"@types/node": "^22.19.19",
 		"@vitest/coverage-v8": "^5.1.2",
